@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "instances": [
+    {
+      "url": "https://redlib.r4fo.com",
+      "country": "DE",
+      "version": "v2026.1123.1",
+      "cloudflare": true
+    },
     {
       "url": "https://redlib.cow.rip",
       "country": "IN",
